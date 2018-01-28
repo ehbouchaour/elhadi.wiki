@@ -35,7 +35,7 @@ pour procéder à la mise en ouvre de l'intégration continue , j'ai choisi un p
 pour le déploiement j'ai déployé deux application en même temps (la première est configurée a partir du site Heroku comme indiqué ci_dessus et la deuxième c'est à travers la configuration de .travis.yml (l'application nommée quiet-journey-55112) en fait c'est heroku qui l'a donnée le nom (la commande heroku create en suite heroku auth:token pour secure api-key).
 
 ![](https://github.com/ehbouchaour/elhadi/blob/master/photoci/Heroku%20deploiement.png)
-
+![](https://github.com/ehbouchaour/elhadi/blob/master/photoci/Heroku%20deploiement2.png)
 
 
 
