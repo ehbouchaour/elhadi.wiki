@@ -14,6 +14,8 @@ pour procéder à la mise en ouvre de l'intégration continue , j'ai choisi un p
 
 1- Création d'un dépôt nommé elhadi au niveau de github (dépôt public--ehbouchaour/elhadi);
 
+### Pour accéder au projet sur GitHub :chercher ### ehbouchaour/elhadi  
+
 2- Copier et envoyer le code source (elhadi) à github
 
 3- Accéder au site de Travis CI https://travis-ci.org/ pour autoriser Travis CI à interagir avec le compte GitHub, ensuite choisir le code sur lequel on veut travailler (add New repository (+) et switch on devant l'application concernée).
@@ -29,3 +31,4 @@ image (imprime écran option activation automatique)
 
 ### Construction du Pipeline
 ![](https://github.com/ehbouchaour/elhadi/blob/master/photoci/Pipelinebuild.png)
+ 
