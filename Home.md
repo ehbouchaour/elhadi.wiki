@@ -32,7 +32,9 @@ pour procéder à la mise en ouvre de l'intégration continue , j'ai choisi un p
 
 **Nb:** ici le **déploiement** est **conditionnel** on indique à **Heroku** de procéder au déploiement aprés que **travis** termine son traitement.(si travis échoue heroku ne fait pas le déploiement). et en plus dans la brache Master (indiqué aussi dans le fichier .travis.yml) (l'application nommée elhadi).
 
-pour le déploiement j'ai déployé deux application en même temps (la première est configurée a partir du site Heroku comme indiqué ci_dessus et la deuxième c'est à travers la configuration de .travis.yml (l'application nommée quiet-journey-55112) en fait c'est heroku qui l'a donnée le nom (la commande heroku create en suite heroku auth:token pour secure)
+pour le déploiement j'ai déployé deux application en même temps (la première est configurée a partir du site Heroku comme indiqué ci_dessus et la deuxième c'est à travers la configuration de .travis.yml (l'application nommée quiet-journey-55112) en fait c'est heroku qui l'a donnée le nom (la commande heroku create en suite heroku auth:token pour secure api-key).
+
+
 
 
 
