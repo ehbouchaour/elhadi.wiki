@@ -16,7 +16,7 @@ pour procéder à la mise en ouvre de l'intégration continue , j'ai choisi un p
 
 2- Copier et envoyer le code source (elhadi) à github
 
-### Pour accéder au projet sur GitHub :chercher ### ehbouchaour/elhadi
+### Pour accéder au projet sur GitHub :chercher ### ehbouchaour/elhadi ou **https://github.com/ehbouchaour/elhadi**
 
 3- Accéder au site de Travis CI https://travis-ci.org/ pour autoriser Travis CI à interagir avec le compte GitHub, ensuite choisir le code sur lequel on veut travailler (add New repository (+) et switch on devant l'application concernée).
 
