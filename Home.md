@@ -27,4 +27,5 @@ pour procéder à la mise en ouvre de l'intégration continue , j'ai choisi un p
 **Nb:** ici le **déploiement** est **conditionnel** on indique à **Heroku** de procéder au déploiement aprés que **travis** termine son traitement.(si travis échoue heroku ne fait pas le déploiement).
 image (imprime écran option activation automatique)
 
-![](https://github.com/ehbouchaour/hdi/blob/master/photoci/Pipelinebuild.png)
+### Construction du Pipeline
+![](https://github.com/ehbouchaour/elhadi/blob/master/photoci/Pipelinebuild.png)
