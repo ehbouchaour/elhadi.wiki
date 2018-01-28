@@ -34,5 +34,5 @@ https://dashboard.heroku.com/apps/elhadi
 
 
 ### Construction du Pipeline
-
+https://github.com/ehbouchaour/elhadi/blob/master/photoci/Pipelinebuild.png
  
