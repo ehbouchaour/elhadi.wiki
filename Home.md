@@ -26,11 +26,14 @@ pour procéder à la mise en ouvre de l'intégration continue , j'ai choisi un p
 
 5- Aprés création du ficher .travis.yml, on fait un push au github, cela va déclencher la construction du pipeline par **travis** (**Compile**, **Test** ,**Package** et **Verify**) , le **déploiement** automatique sera effectué dans **Heroku**     
 
-6- On doit aussi configurer Heroku pour déployer automatiquement notre application, j'ai choisi le même compte Github pour accéder à Heroku, création d'une nouvelle application (ex:même nom que celle dans le dépôt), ensuite connecter à github (ehbouchaour/) et activation de déploiement automatique.
+6- On doit aussi configurer Heroku pour déployer automatiquement notre application, j'ai choisi le même compte Github pour accéder à Heroku, création d'une nouvelle application (ex:même nom que celle dans le dépôt), ensuite connecter à github (ehbouchaour/elhadi) et activation de déploiement automatique.
 
-**Nb:** ici le **déploiement** est **conditionnel** on indique à **Heroku** de procéder au déploiement aprés que **travis** termine son traitement.(si travis échoue heroku ne fait pas le déploiement).
-image (imprime écran option activation automatique)
-https://dashboard.heroku.com/apps/elhadi
+![](https://github.com/ehbouchaour/elhadi/blob/master/photoci/herokuconfig.png)
+
+**Nb:** ici le **déploiement** est **conditionnel** on indique à **Heroku** de procéder au déploiement aprés que **travis** termine son traitement.(si travis échoue heroku ne fait pas le déploiement). et en plus dans la brache Master (indiqué aussi dans le fichier .travis.yml) (l'application nommée elhadi).
+
+pour le déploiement j'ai déployé deux application en même temps (la première est configurée a partir du site Heroku comme indiqué ci_dessus et la deuxième c'est à travers la configuration de .travis.yml (l'application nommée quiet-journey-55112) en fait c'est heroku qui l'a donnée le nom (la commande heroku create en suite heroku auth:token pour secure)
+
 
 
 ### Construction du Pipeline
