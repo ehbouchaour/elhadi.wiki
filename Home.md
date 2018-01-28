@@ -22,7 +22,7 @@ pour procéder à la mise en ouvre de l'intégration continue , j'ai choisi un p
 
 4- Création de fichier de configuration .travis.yml dans la racine du dépôt,ce fichier spécifie le langage de programmation utilisé, l'environnement de construction et de test souhaité... et sera utilisé par travis pour exécuter ce qui a été demandé.
 
-Pour accéder au projet sur Travis: le lien https://travis-ci.org/ehbouchaour/elhadi
+### Pour accéder au projet sur Travis: le lien https://travis-ci.org/ehbouchaour/elhadi
 
 5- Aprés création du ficher .travis.yml, on fait un push au github, cela va déclencher la construction du pipeline par **travis** (**Compile**, **Test** ,**Package** et **Verify**) , le **déploiement** automatique sera effectué dans **Heroku**     
 
@@ -30,7 +30,9 @@ Pour accéder au projet sur Travis: le lien https://travis-ci.org/ehbouchaour/el
 
 **Nb:** ici le **déploiement** est **conditionnel** on indique à **Heroku** de procéder au déploiement aprés que **travis** termine son traitement.(si travis échoue heroku ne fait pas le déploiement).
 image (imprime écran option activation automatique)
+https://dashboard.heroku.com/apps/elhadi
+
 
 ### Construction du Pipeline
-![](https://github.com/ehbouchaour/elhadi/blob/master/photoci/Pipelinebuild.png)
+
  
